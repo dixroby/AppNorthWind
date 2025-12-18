@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/1. Enterprise Business Rules/">
+    <Project Path="AppNorthWind.Sales.Entities/AppNorthWind.Sales.Entities.csproj" />
+  </Folder>
+  <Folder Name="/2. Application Business Rules/">
+    <Project Path="AppNorthWind.Sales.Backend.BusinessObjects/AppNorthWind.Sales.Backend.BusinessObjects.csproj" />
+  </Folder>
+  <Folder Name="/3. Interface Adapters/" />
+  <Folder Name="/4. Frameworks And Drivers/" />
+</Solution>
